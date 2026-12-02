@@ -2,7 +2,7 @@
 #   SE2ExtendedToolbars.dll, 0Harmony.dll, launch.cmd (double-click), launch.ps1, find-game.ps1, README.md, 0Harmony-LICENSE.txt,
 #   built-for.txt (the game build it was compiled against - the launcher won't pick an older one)
 # Output: dist\SE2ExtendedToolbars_v<version>.zip
-param([string]$Version = "1.0.0")
+param([string]$Version = "1.0.1")
 $ErrorActionPreference = "Stop"
 $repo = $PSScriptRoot
 $name = "SE2ExtendedToolbars"

@@ -1,6 +1,6 @@
 # SE2ExtendedToolbars
 
-Current version: **1.0.0** (assembly/file version **1.0.0.0**).
+Current version: **1.0.1** (assembly/file version **1.0.1.0**).
 
 Adds mouse-wheel navigation to Space Engineers 2 toolbars: cycle cells with the wheel, cycle block variants with Shift+wheel, and cycle toolbar pages with Ctrl+Shift+wheel.
 
@@ -22,6 +22,18 @@ save you care about first.
 
 Prefer starting from Steam? Add this to the game's Launch Options instead:
 `-plugins:"C:\full\path\to\SE2ExtendedToolbars.dll"`
+
+## Create a game shortcut that loads the plugin
+
+1. Extract the release zip to a permanent folder. Keep `SE2ExtendedToolbars.dll` and `0Harmony.dll` together in that folder.
+2. In your Steam library folder, find `SpaceEngineers2\Game2\SpaceEngineers2.exe`. The Steam library path can differ between PCs.
+3. Right-click `SpaceEngineers2.exe` and choose **Show more options** (if shown) > **Send to** > **Desktop (create shortcut)**.
+4. Right-click the new shortcut, choose **Properties**, and edit **Target**. Keep the executable path in quotes, then append a space and the plugin argument. For example:
+
+   `"C:\SteamLibrary\steamapps\common\SpaceEngineers2\Game2\SpaceEngineers2.exe" -plugins:"C:\Games\SE2ExtendedToolbars\SE2ExtendedToolbars.dll"`
+
+   Replace both example paths with the actual game executable and the extracted plugin DLL locations. Do not put the `-plugins` argument in **Start in**.
+5. Optionally set **Start in** to the game's `Game2` folder, click **Apply**, then **OK**. Start Steam and use the shortcut to launch the game with the plugin.
 
 ## What it does
 
